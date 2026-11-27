@@ -1,5 +1,9 @@
 # png-squeeze — Squeeze screenshots into the smallest PNG
 
+[![make.fun · png-squeeze-01-run-20261127](https://make.fun/badge/png-squeeze-01-run-20261127.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+[![rank](https://make.fun/badge/png-squeeze-01-run-20261127/getter-robo1/makefun-png-squeeze/rank.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+[![reward](https://make.fun/badge/png-squeeze-01-run-20261127/getter-robo1/makefun-png-squeeze/reward.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+
 Entry for make.fun's **Squeeze screenshots into the smallest PNG, 27 November
 2026** bounty
 ([bounty page](https://make.fun/bounty/png-squeeze-01-run-20261127)): one
@@ -56,3 +60,7 @@ exact, all 8 answered. One run of the whole set takes ~27 s on one CPU
 ## Licence
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Built for the make.fun bounty. Play more entries and earn with my referral link: https://make.fun/r/thf4xkts
